@@ -1,0 +1,14 @@
+[server]
+# Uploads are limited to 50 MB and are held in memory only.
+maxUploadSize = 50
+
+[browser]
+# Do not send usage statistics to external services.
+gatherUsageStats = false
+
+[client]
+# Show only the error type to users, never tracebacks that could include data.
+showErrorDetails = "type"
+
+[theme]
+primaryColor = "#1F5FA8"
